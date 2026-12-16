@@ -69,3 +69,8 @@ $strawBerRy.quiT();
 IeX $R
 ```
 *(Note: This result was cherry-picked)*
+
+## See also
+
+[PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) — commercial virtualization/obfuscation for PowerShell you **own** and distribute (contrasts with LLM-assisted obfuscation experiments). [VS Code extension](https://github.com/PELock/PowerShell-Pro-Obfuscator-VSCode-Extension).
+
